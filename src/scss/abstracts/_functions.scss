@@ -1,0 +1,14 @@
+@use 'sass:math';
+@use '_variables.scss' as *;
+
+@function rem($pixels, $context: $font-size-base) {
+    @if (math.is-unitless($pixels)) {
+        $pixels: $pixels * 1px;
+    }
+
+    @if (math.is-unitless($context)) {
+        $context: $context * 1px;
+    }
+
+    @return math.div($pixels, $context) * 1rem;
+}

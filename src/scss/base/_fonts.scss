@@ -1,0 +1,8 @@
+$fontsPath: '/src/fonts/';
+
+@font-face {
+    font-family: 'Bildad';
+    font-weight: 600;
+
+    src: url("#{$fontsPath}bildad.ttf") format('truetype'),
+}

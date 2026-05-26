@@ -1,0 +1,99 @@
+@use '_functions.scss' as *;
+
+//@mixin cut-text($line-count, $line-height) {
+//    line-height: rem($line-height);
+//
+//    display: -webkit-box;
+//    overflow: hidden;
+//    -webkit-box-orient: vertical;
+//    -webkit-line-clamp: $line-count;
+//
+//    height: rem($line-height * $line-count);
+//}
+//
+//@mixin text-truncate-by-row($row: 2) {
+//    display: -webkit-box;
+//    overflow: hidden;
+//    -webkit-line-clamp: $row;
+//    -webkit-box-orient: vertical;
+//
+//    word-wrap: break-word;
+//}
+
+@mixin text-props($font-size: null, $line-height: null, $font-weight: null, $font-family: null, $font-style: null) {
+    @if $font-family {
+      font-family: $font-family;
+    }
+    @if $font-size {
+      font-size: rem($font-size);
+    }
+    @if $font-weight {
+      font-weight: $font-weight;
+    }
+    @if $font-style {
+      font-style: $font-style;
+    }
+    @if $font-size and $line-height {
+      line-height: calc($line-height / $font-size);
+    }
+}
+
+//@mixin tracking($font-size, $percentage) {
+//  letter-spacing: calc($font-size * calc($percentage / 100));
+//}
+//
+//@mixin flex-align-center($gap: 0) {
+//  display: flex;
+//  align-items: center;
+//  gap: rem($gap);
+//}
+//
+//@mixin truncate {
+//  overflow: hidden;
+//  text-overflow: ellipsis;
+//  white-space: nowrap;
+//}
+//
+//@mixin multiline-truncate($lines: 2) {
+//  display: -webkit-box;
+//  -webkit-line-clamp: $lines;
+//  -webkit-box-orient: vertical;
+//  overflow: hidden;
+//  text-overflow: ellipsis;
+//}
+//
+//
+//@mixin gradient-text($direction: 225deg, $start-color: #A37151 0%, $end-color: #C8977F 100%) {
+//  background-image: linear-gradient($direction, $start-color, $end-color);
+//  background-clip: text;
+//  -webkit-background-clip: text;
+//  color: transparent;
+//}
+//
+//
+//@mixin position-stretch($z-index: null, $position: absolute) {
+//  position: $position;
+//  @if $z-index {
+//    z-index: $z-index;
+//  }
+//  top: 0;
+//  left: 0;
+//
+//  width: 100%;
+//  height: 100%;
+//}
+//
+//@mixin position-center($z-index: null, $position: absolute) {
+//    position: $position;
+//    @if $z-index {
+//        z-index: $z-index;
+//    }
+//    top: 50%;
+//    left: 50%;
+//
+//    transform: translate(-50%, -50%);
+//}
+//
+//@mixin flex-item-width($num, $gap) {
+//  width: calc((100% / #{$num}) - (((#{$num} - 1) / #{$num}) * #{$gap}));
+//}

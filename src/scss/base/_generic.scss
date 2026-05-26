@@ -1,0 +1,161 @@
+@use '../abstracts/_functions.scss' as *;
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+
+    margin: 0;
+    padding: 0;
+
+    &::before,
+    &::after {
+        box-sizing: border-box;
+    }
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+
+    color: inherit;
+}
+
+//
+//html {
+//    height: 100%;
+//}
+//
+//body {
+//    height: 100%;
+//    min-height: 100%;
+//}
+//
+//body {
+//    //background-color: rgb(0 0 0 / 1);
+//}
+
+//a {
+//    //font-size: rem(20);
+//    //
+//    //color: white;
+//}
+
+
+//
+//.page-title {
+//    display: none;
+//}
+//
+//body {
+//    font-family: $font-family-name-Suisse;
+//}
+//
+//body.page-body {
+//    background-color: $gallery;
+//    max-width: rem(1920);
+//    margin: 0 auto;
+//
+//    &::before,
+//    &::after {
+//        position: fixed;
+//        top: 0;
+//        left: 0;
+//        z-index: -1;
+//
+//        content: '';
+//
+//        display: block;
+//        width: 100%;
+//        height: 100%;
+//
+//        background-repeat: no-repeat;
+//        background-size: 84%;
+//
+//        @media #{$screen-tablet} {
+//            background-size: 75%;
+//        }
+//
+//        @media #{$screen-desktop} {
+//            background-size: 60%;
+//        }
+//    }
+//
+//    &::before {
+//        background-image: url('/local/assets/images/star-bg-1.png');
+//        background-position-x: rem(60);
+//
+//        left: rem(-185);
+//        top: rem(-30);
+//
+//        @media #{$screen-tablet} {
+//            left: rem(-220);
+//            top: rem(-100);
+//        }
+//
+//        @media #{$screen-desktop} {
+//            left: 0;
+//            top: 0;
+//        }
+//    }
+//
+//    &::after {
+//        top: rem(155);
+//        left: rem(20);
+//
+//        background-image: url('/local/assets/images/star-bg-2-tablet.png');
+//        background-position: right top;
+//
+//        @media #{$screen-tablet} {
+//            top: 0;
+//            left: 0;
+//        }
+//
+//        @media #{$screen-desktop} {
+//            background-image: url('/local/assets/images/star-bg-2.png');
+//            background-size: 68%;
+//        }
+//    }
+//
+//    &.fancybox-active {
+//        overflow: hidden;
+//    }
+//
+//    &.page-body {
+//        &--profile {
+//            .header__search {
+//                display: none;
+//
+//                @media #{$screen-desktop-small} {
+//                    display: block;
+//                }
+//            }
+//        }
+//    }
+//}
+//
+//a {
+//    outline: 0;
+//    text-decoration: none;
+//
+//    &:hover,
+//    &:focus,
+//    &:active {
+//        outline: 0;
+//    }
+//}
+//
+//img {
+//    display: block;
+//
+//    max-width: 100%;
+//    height: auto;
+//
+//    -webkit-tap-highlight: none;
+//}
+//
+//.background-none  {
+//    background: none !important;
+//}
